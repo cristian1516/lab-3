@@ -1,0 +1,38 @@
+<ASSEMBLER_INFO>
+ <VERSION>2.2.8</VERSION>
+ <DEVICE>"ATmega328PB"</DEVICE>
+ <WORKING_DIR>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\Debug</WORKING_DIR>
+ <INCLUDE_PATH>
+  <DIR>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc</DIR>
+  <DIR>C:\Program Files (x86)\Atmel\Studio\7.0\toolchain\avr8\avrassembler\Include</DIR>
+  <DIR></DIR>
+ </INCLUDE_PATH>
+ <SOURCE_FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</SOURCE_FILE>
+ <INCLUDED_FILES>
+  <FILE>C:/Program Files (x86)\Atmel\Studio\7.0\Packs\atmel\ATmega_DFP\1.7.374\avrasm\inc\m328PBdef.inc</FILE>
+ </INCLUDED_FILES>
+ <OBJECT_FILES>
+  <FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\Debug\AssemblerApplication6.obj</FILE>
+ </OBJECT_FILES>
+ <HEX_FILES>
+  <FILE>AssemblerApplication6.hex</FILE>
+ </HEX_FILES>
+ <OUTPUT_FILES>
+  <FILE>AssemblerApplication6.map</FILE>
+  <FILE>AssemblerApplication6.lss</FILE>
+ </OUTPUT_FILES>
+ <LABELS>
+  <RESET><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>58</LINE></RESET>
+  <ISR_PCINT1><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>278</LINE></ISR_PCINT1>
+  <ISR_TIMER1_COMPA><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>168</LINE></ISR_TIMER1_COMPA>
+  <ISR_TIMER0_OVF><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>234</LINE></ISR_TIMER0_OVF>
+  <table7seg><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>51</LINE></table7seg>
+  <MAIN_LOOP><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>160</LINE></MAIN_LOOP>
+  <SHOW_DECENAS><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>201</LINE></SHOW_DECENAS>
+  <SHOW_UNIDADES><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>180</LINE></SHOW_UNIDADES>
+  <END_MUX_ISR><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>221</LINE></END_MUX_ISR>
+  <END_TIMER_ISR><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>269</LINE></END_TIMER_ISR>
+  <CHECK_DECREMENT><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>308</LINE></CHECK_DECREMENT>
+  <UPDATE_LAST_STATE><FILE>C:\Users\USUARIO\Documents\Atmel Studio\7.0\AssemblerApplication6\AssemblerApplication6\main.asm</FILE><LINE>327</LINE></UPDATE_LAST_STATE>
+ </LABELS>
+</ASSEMBLER_INFO>
